@@ -11,9 +11,10 @@ El libro en PDF se publica en el Repositorio Institucional del TEC; sus enlaces 
 | Carpeta | Qué contiene |
 |---|---|
 | `index.html` | Página de inicio del sitio |
-| `recursos-interactivos/` | Recursos de los capítulos 9, 10 y 14 (cápsulas guiadas, laboratorio, prácticas, constructor de prompts) |
+| `recursos-interactivos/` | Recursos de los capítulos 9, 10 y 14 (cápsulas guiadas, laboratorio, prácticas, constructor de prompts) y la página para probar listados |
 | `construcciones/` | Una página por construcción, con el applet funcionando y su listado de comandos |
 | `ggb/` | Los once archivos `.ggb` (seis del capítulo 9 y cinco del capítulo 10) |
+| `plantillas/` | Construcción base (`plantilla-base.ggb`), página con registro de interacción y hoja de registro del estudiante |
 
 Las páginas cargan GeoGebra desde geogebra.org, así que necesitan conexión a internet.
 
