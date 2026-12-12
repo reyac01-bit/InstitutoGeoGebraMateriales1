@@ -212,12 +212,14 @@ curva = Poligonal(conv)
 txtA = Texto(&quot;Área = &quot; + A, (6.5, 1.4))
 # Vista CAS (parte simbólica):
 #   F := Laplace(exp(-t), t)
-#   G := Laplace(Si(0 &lt;= t &lt;= 2, 1), t)
+#   G := Laplace(Si(0 &lt;= t &lt;= 2, 1, 0), t)
 #   Factoriza(F * G)
-#   LaplaceInversa(F * G, s)
+#   LaplaceInversa(F * G, t)
 # Correcciones del 10-nov-2026: f y g llevan el caso contrario (0); sin él, Integral(h, 0, t)
 # quedaba indefinida. En la secuencia, Integral va con tres argumentos: con (expr, x, 0, s)
-# GeoGebra calculaba IntegralEntre(expr, x, 0, s), el área entre la curva y la recta y = x.</pre>
+# GeoGebra calculaba IntegralEntre(expr, x, 0, s), el área entre la curva y la recta y = x.
+# Corrección del 11-dic-2026 (Vista CAS): G lleva el caso contrario (0) y LaplaceInversa usa t,
+# porque Laplace con dos argumentos devuelve la transformada escrita en la misma variable t.</pre>
   </details>
   <div class="btn-row" style="margin-top:22px;justify-content:space-between"><a class="btn ghost sm" href="cap09-ejemplo3.html">← Ejemplo 3 (cap. 9)</a><a class="btn ghost sm" href="cap09-ejemplo5.html">Ejemplo 5 (cap. 9) →</a></div>
 </div></section>
