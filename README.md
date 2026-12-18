@@ -4,7 +4,7 @@ Materiales que acompañan al libro *Construir, enseñar e investigar con GeoGebr
 
 **Sitio:** https://reyac01-bit.github.io/InstitutoGeoGebraMateriales1/
 
-El libro en PDF se publica en el Repositorio Institucional del TEC; sus enlaces y códigos QR apuntan a este sitio.
+El libro en PDF está en el Repositorio Institucional del TEC: https://repositoriotec.tec.ac.cr/handle/2238/19022 . Sus enlaces y códigos QR apuntan a este sitio.
 
 ## Contenido
 
